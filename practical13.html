@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Student Profile</title>
+
+    <!-- Internal CSS -->
+    <style>
+
+        /* Element Selector */
+        body {
+            background-color: #FFF0E6;
+            font-family: Arial;
+            color: #4A1C12;
+        }
+
+        h1 {
+            color: #B22222;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: #ffb2c0;
+            border: 2px solid blue;
+            padding: 15px;
+            margin: 15px;
+        }
+
+        /* ID Selector */
+        #name {
+            color: #C62828;
+            font-size: 25px;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            background-color: #FFF3E0;
+            border: 1px solid #9d00e6;
+            padding: 5px;
+        }
+
+        /* Combined Selector */
+        h2, h3 {
+            color: #D84315;
+        }
+
+        /* Specificity Example */
+        p {
+            color: #E65100;
+        }
+
+        .info {
+            color: #BF360C;
+        }
+
+        #highlight {
+            color: #B71C1C;
+        }
+
+        /* Inheritance */
+        .details {
+            color: #8D3B16;
+            font-size: 18px;
+        }
+
+    </style>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style_12.css">
+
+</head>
+
+<body>
+
+    <h1>MY STUDENT PROFILE</h1>
+
+    <div class="profile">
+
+        <h2 id="name">Navni</h2>
+
+        <p class="details">
+            I am a first year Computer Science student
+            at Chitkara University.
+        </p>
+
+        <h3>Personal Details</h3>
+
+        <p><b>Name:</b> Navni</p>
+        <p><b>Course:</b> B.Tech CSE</p>
+        <p><b>University:</b> Chitkara University</p>
+        <p><b>Year:</b> First Year</p>
+
+    </div>
+
+    <div class="profile">
+
+        <h2>My Hobbies</h2>
+
+        <ul>
+            <li>Listening to Music</li>
+            <li>Reading Books</li>
+            <li>Learning Coding</li>
+            <li>Travelling</li>
+        </ul>
+
+    </div>
+
+    <div class="profile">
+
+        <h2>CSS Specificity Example</h2>
+
+        <p>This is an element selector.</p>
+
+        <p class="info">
+            This is a class selector.
+        </p>
+
+        <p id="highlight" class="info">
+            This is an ID selector.
+        </p>
+
+    </div>
+
+    <div class="profile">
+
+        <h2>Contact Information</h2>
+
+        <label>Enter Your Name:</label>
+        <input type="text" placeholder="Your name">
+
+        <br><br>
+
+        <label>Enter Your Email:</label>
+        <input type="email" placeholder="Your email">
+
+    </div>
+
+    <footer>
+        <p style="text-align: center;">
+            Created by Navni | First Year CSE
+        </p>
+    </footer>
+
+</body>
+</html>
