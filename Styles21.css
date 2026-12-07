@@ -1,0 +1,140 @@
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fce4ec;
+}
+
+/* Header */
+header {
+    background-color: #046b50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    background-color: #f4b6c9;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #064e3b;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Sections */
+section {
+    padding: 25px;
+    margin: 20px auto;
+    width: 90%;
+    background-color: white;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #046b50;
+    text-align: center;
+}
+
+/* Event Cards */
+.event-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.event-card {
+    background-color: #fce4ec;
+    padding: 15px;
+    width: 30%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.event-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.gallery img {
+    width: calc(50% - 8px);
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Video */
+video {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #046b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .event-card {
+        width: 45%;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .event-card {
+        width: 100%;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    section {
+        width: 95%;
+        padding: 15px;
+    }
+}
