@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitkara News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background-color: #eaf2ff;
+        }
+
+        header {
+            background-color: #c62828;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        nav {
+            background-color: #123c75;
+            padding: 2vh;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 2vw;
+            font-size: 1rem;
+        }
+
+        .main {
+            width: 90%;
+            margin: auto;
+            padding: 2vh;
+        }
+
+        h2 {
+            color: #c62828;
+        }
+
+        .news-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2vw;
+        }
+
+        .news {
+            background-color: white;
+            border: 2px solid #123c75;
+            border-radius: 10px;
+            padding: 2vh;
+            width: 27%;
+            box-sizing: border-box;
+        }
+
+        .news h3 {
+            color: #123c75;
+        }
+
+        .news p {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .news button {
+            background-color: #c62828;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #123c75;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+            margin-top: 3vh;
+        }
+
+        /* Tablet screen */
+        @media screen and (max-width: 768px) {
+            .news {
+                width: 45%;
+            }
+
+            nav a {
+                margin: 1vw;
+            }
+        }
+
+        /* Mobile screen */
+        @media screen and (max-width: 480px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            nav a {
+                display: block;
+                margin: 2vh;
+            }
+
+            .news {
+                width: 100%;
+            }
+
+            .main {
+                width: 95%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CHITKARA NEWS PORTAL</h1>
+        <p>Your Campus, Your News</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Campus News</a>
+        <a href="#">Events</a>
+        <a href="#">Sports</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="main">
+
+        <h2>Latest Campus News</h2>
+
+        <div class="news-container">
+
+            <div class="news">
+                <h3>Annual Fest Announcement</h3>
+                <p>Chitkara University is preparing for its annual cultural fest. Students can participate in dance, music and other activities.</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="news">
+                <h3>Sports Competition</h3>
+                <p>The university is organizing an inter-department sports competition. Students can register for different games.</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="news">
+                <h3>New Technology Workshop</h3>
+                <p>A special technology workshop will be organized for students to learn about new developments in the IT field.</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="news">
+                <h3>Campus Placement Drive</h3>
+                <p>Several companies are visiting the campus for placement opportunities and student recruitment.</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="news">
+                <h3>Library Update</h3>
+                <p>The university library has added new books and study materials for students.</p>
+                <button>Read More</button>
+            </div>
+
+            <div class="news">
+                <h3>Student Achievement</h3>
+                <p>Chitkara students have achieved success in a recent technical competition.</p>
+                <button>Read More</button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>Chitkara University News Portal</p>
+        <p>Designed by a Student | 2026</p>
+    </footer>
+
+</body>
+</html>
