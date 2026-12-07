@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+
+<body bgcolor="#FFFFFF">
+
+    <h1 align="center">
+        <font color="#990000">CHITKARA UNIVERSITY</font>
+    </h1>
+
+    <h2 align="center">
+        <font color="#CC0000">Student Registration Portal</font>
+    </h2>
+
+    <form>
+
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+
+            Full Name:<br>
+            <input type="text" name="fullname"
+                   placeholder="Enter your full name"
+                   required minlength="3" maxlength="30">
+            <br><br>
+
+            Roll Number:<br>
+            <input type="text" name="rollno"
+                   required pattern="[0-9]{10}"
+                   maxlength="10"
+                   title="Enter 10 digit roll number">
+            <br><br>
+
+            Father's Name:<br>
+            <input type="text" name="father"
+                   required minlength="3" maxlength="30">
+            <br><br>
+
+            Password:<br>
+            <input type="password" name="password"
+                   required minlength="6" maxlength="15">
+            <br><br>
+
+            Gender:<br>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Academic Information</b></legend>
+
+            Select Department:<br>
+            <select name="department" required>
+                <option value="">Choose Department</option>
+                <option>Computer Science</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+            </select>
+
+            <br><br>
+
+            Select Semester:<br>
+            <select name="semester" required>
+                <option value="">Choose Semester</option>
+                <option>Semester 1</option>
+                <option>Semester 2</option>
+                <option>Semester 3</option>
+                <option>Semester 4</option>
+            </select>
+
+            <br><br>
+
+            Technical Interests:<br>
+            <input type="checkbox" name="interest" value="Web Development"> Web Development<br>
+            <input type="checkbox" name="interest" value="AI"> Artificial Intelligence<br>
+            <input type="checkbox" name="interest" value="Cyber Security"> Cyber Security<br>
+            <input type="checkbox" name="interest" value="App Development"> App Development
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Contact Information</b></legend>
+
+            Email Address:<br>
+            <input type="email" name="email"
+                   placeholder="Enter email" required>
+            <br><br>
+
+            Phone Number:<br>
+            <input type="tel" name="phone"
+                   placeholder="Enter phone number"
+                   required pattern="[0-9]{10}"
+                   maxlength="10"
+                   title="Enter a 10 digit phone number">
+            <br><br>
+
+            Age:<br>
+            <input type="number" name="age"
+                   min="16" max="30" required>
+            <br><br>
+
+            Residence Type:<br>
+            <input type="radio" name="residence" value="Hosteller" required> Hosteller
+            <input type="radio" name="residence" value="Day Scholar"> Day Scholar
+
+            <br><br>
+
+            Address:<br>
+            <textarea name="address" rows="4" cols="30"
+                      placeholder="Enter your address"
+                      required minlength="10" maxlength="100"></textarea>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Declaration</b></legend>
+
+            <input type="checkbox" name="declaration" required>
+            I confirm that all the information given above is correct.
+
+        </fieldset>
+
+        <br>
+
+        <center>
+            <input type="submit" value="Submit Registration">
+            <input type="reset" value="Clear Form">
+        </center>
+
+    </form>
+
+</body>
+</html>
