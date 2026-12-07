@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitkara Student Corner</title>
+
+    <style>
+
+        body {
+            background-color: #FFF9E6;
+            font-family: Arial;
+            margin: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #795500;
+            background-color: #FFE082;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #B8860B;
+            text-align: center;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: #FFFDF5;
+            border: 2px solid #E6B800;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .box h3 {
+            color: #8B6508;
+        }
+
+        .box p {
+            color: #444444;
+        }
+
+        /* Hover pseudo-class */
+        .box:hover {
+            background-color: #FFF0B3;
+            border-color: #C99700;
+            transform: scale(1.05);
+        }
+
+        /* Link pseudo-class */
+        a {
+            color: #8B6508;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #D49B00;
+        }
+
+        /* Before pseudo-element */
+        h2::before {
+            content: " ★ ";
+            color: #E6B800;
+        }
+
+        /* After pseudo-element */
+        h2::after {
+            content: "★";
+            color: #E6B800;
+        }
+
+        /* First letter pseudo-element */
+        .box p::first-letter {
+            color: #B8860B;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Button hover */
+        button {
+            background-color: #E6B800;
+            color: #4A3700;
+            border: none;
+            padding: 10px 20px;
+        }
+
+        button:hover {
+            background-color: #C99700;
+            color: white;
+        }
+
+        footer {
+            background-color: #FFE082;
+            color: #795500;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CHITKARA UNIVERSITY</h1>
+
+    <h2>STUDENT CORNER</h2>
+
+    <div class="container">
+
+        <div class="box">
+            <h3>Campus Events</h3>
+            <p>Stay updated about college fests, cultural events and activities.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="box">
+            <h3>Student Clubs</h3>
+            <p>Join different clubs and explore your interests and talents.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="box">
+            <h3>Library</h3>
+            <p>Find books, study materials and useful academic resources.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="box">
+            <h3>Sports</h3>
+            <p>Take part in sports activities and college competitions.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+    <h2>Useful Links</h2>
+
+    <p style="text-align:center;">
+        <a href="https://www.chitkara.edu.in/">Chitkara University Website</a>
+    </p>
+
+    <footer>
+        <p>Welcome to Chitkara Student Corner!</p>
+        <p>Designed by a Student</p>
+    </footer>
+
+</body>
+</html>
