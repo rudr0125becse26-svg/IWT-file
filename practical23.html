@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: gainsboro;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #d98fa8;
+        }
+
+        .navbar-brand, .nav-link {
+            color: #333333;
+        }
+
+        .heading {
+            background-color: #f5c6d6;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background-color: #fce8ef;
+            border: 1px solid #d9a5b7;
+        }
+
+        .btn-pink {
+            background-color: #d98fa8;
+            color: white;
+        }
+
+        .btn-pink:hover {
+            background-color: #bd718d;
+            color: white;
+        }
+
+        footer {
+            background-color: #d5d5d5;
+            text-align: center;
+            padding: 12px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Student Portal</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#profile">Profile</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">Register</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Heading -->
+    <div class="heading">
+        <h1>Welcome to Student Portal</h1>
+        <p>Manage your studies and student information easily.</p>
+    </div>
+
+    <div class="container">
+
+        <!-- Student Cards using Grid -->
+        <h3 class="mb-3" id="profile">Student Dashboard</h3>
+
+        <div class="row g-3">
+
+            <div class="col-md-4">
+                <div class="card p-3 text-center">
+                    <h5>Student Name</h5>
+                    <p>Navni</p>
+                    <button class="btn btn-pink">View Profile</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 text-center">
+                    <h5>Course</h5>
+                    <p>B.Tech CSE</p>
+                    <button class="btn btn-pink">View Course</button>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3 text-center">
+                    <h5>Attendance</h5>
+                    <p>85%</p>
+                    <button class="btn btn-pink">Check Attendance</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Course Section -->
+        <h3 class="mt-4 mb-3" id="courses">My Courses</h3>
+
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="card p-3">
+                    <h5>Web Development</h5>
+                    <p>Learn HTML, CSS and Bootstrap.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card p-3">
+                    <h5>Programming in C</h5>
+                    <p>Learn basic programming concepts.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Registration Form -->
+        <h3 class="mt-4 mb-3" id="register">Student Registration Form</h3>
+
+        <div class="card p-4">
+            <form>
+                <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" placeholder="Enter your name">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" placeholder="Enter your email">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Select Course</label>
+                    <select class="form-select">
+                        <option>Select your course</option>
+                        <option>B.Tech CSE</option>
+                        <option>B.Tech IT</option>
+                        <option>BBA</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-pink">Submit</button>
+                <button type="reset" class="btn btn-secondary">Reset</button>
+            </form>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p class="mb-0">Student Portal | All Rights Reserved</p>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
