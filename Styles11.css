@@ -1,0 +1,26 @@
+/* External CSS */
+
+body {
+    margin: 20px;
+}
+
+h3 {
+    color: #B56576;
+    font-size: 22px;
+}
+
+ul {
+    color: #6A4C93;
+    font-size: 18px;
+}
+
+li {
+    margin: 8px;
+}
+
+footer {
+    background-color: #F8BBD0;
+    padding: 10px;
+    margin-top: 20px;
+    border: 1px solid #D87093;
+}
